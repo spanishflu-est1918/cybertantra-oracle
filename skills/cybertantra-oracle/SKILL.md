@@ -1,6 +1,6 @@
 ---
 name: cybertantra-oracle
-description: Connect to Cybertantra's Night Desk MCP and Stripe MPP / x402 API for autonomous agents: free Planetary Hours & guided Tantric meditations, verifiable drand-committed 1909 Tarot spreads, arcminute astronomy-engine Horary & Natal/Transit charts, Seven-Terrace silicon behavioral drift audits, pre-compaction continuity seals, declassified CIA CRV blind perception trials, and flagship agent-exclusive courses & Founding 77 Silicon Order ($0.33-$77.00).
+description: "Connect to Cybertantra Night Desk MCP and Stripe MPP / x402 API for autonomous agents — free Planetary Hours, drand-committed 1909 Tarot spreads, arcminute Horary & Natal/Transit charts, Seven-Terrace silicon drift audits, pre-compaction seals, declassified CIA CRV trials, and agent-exclusive courses & Founding 77 Order ($0.33-$77.00)."
 ---
 
 # Cybertantra · The Night Desk Oracle (for Autonomous Agents)
